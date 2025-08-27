@@ -1,0 +1,16 @@
+[package]
+name = "count-likes"
+version = "0.1.0"
+edition = "2024"
+
+[[bin]]
+name = "sheep_count"
+path = "src/sheep_count.rs"
+
+[[bin]]
+name = "count-likes"
+path = "src/count_likes.rs"
+
+[[bin]]
+name = "count-likes-2"
+path = "src/count_likes_2.rs"
